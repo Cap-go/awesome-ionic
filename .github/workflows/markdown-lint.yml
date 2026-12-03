@@ -37,3 +37,5 @@ jobs:
           attempt_delay: 60000
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # YouTube responses exceed Node's default 16 KB header limit (HPE_HEADER_OVERFLOW).
+          NODE_OPTIONS: --max-http-header-size=65536
