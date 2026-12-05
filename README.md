@@ -358,6 +358,7 @@ Resources for building, shipping, and maintaining Capacitor apps with AI coding 
 - [n8n nodes](https://github.com/Cap-go/n8n-nodes-capgo) - Automate live updates and native builds from n8n workflows.
 - [Standard Version](https://github.com/Cap-go/standard-version-for-capacitor) - Automated versioning for apps.
 - [Apparent for Capacitor](https://github.com/AhmedAshour/apparent-sdks/tree/main/capacitor) - Analytics for Ionic apps without Firebase: screens from any router, events, purchases and JavaScript errors.
+- [Strata Storage](https://github.com/aoneahsan/strata-storage) - One get/set/remove/query/subscribe API over web storage (localStorage, sessionStorage, IndexedDB, cookies, Cache API) and, through Capacitor, iOS Keychain, Android EncryptedSharedPreferences, SQLite and the filesystem. The TypeScript core has no runtime dependencies.
 - [CI/CD pipeline setup](https://capgo.app/blog/capacitor-cicd-pipeline-setup-guide/) - Automate build, test, and live update deployment.
 - [OTA updates in CI/CD](https://capgo.app/blog/capacitor-ota-updates-cicd-integration-guide/) - Ship over-the-air updates from your pipeline.
 - [Capacitor cloud build services compared](https://capgo.app/best/capacitor-cloud-build/) - Capgo Builder, Codemagic, Bitrise, Capawesome Cloud, GitHub Actions with Fastlane, and Ionic Appflow side by side.
