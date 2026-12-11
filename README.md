@@ -158,6 +158,7 @@ Resources for building, shipping, and maintaining Capacitor apps with AI coding 
 - [Social Login](https://capgo.app/blog/capacitor-social-login-release/) - Google, Apple, and Facebook sign-in with native flows.
 - [OAuth2 in 5 steps](https://capgo.app/blog/5-steps-to-implement-oauth2-in-capacitor-apps/) - Implement OAuth 2.0 with PKCE across iOS, Android, and the web.
 - [Secure token storage](https://capgo.app/blog/secure-token-storage-best-practices-for-mobile-developers/) - Store credentials and session tokens safely on device.
+- [Capacitor Auth Manager](https://github.com/aoneahsan/capacitor-auth-manager) - Google sign-in for Ionic and Capacitor apps with one call that works the same on web, iOS and Android, without a Firebase dependency.
 
 ## Unit Testing
 - [How to Unit Test an Ionic Application](http://www.joshmorony.com/how-to-unit-test-an-ionic-2-application/)
