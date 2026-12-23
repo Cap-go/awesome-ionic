@@ -532,6 +532,7 @@ Production apps whose use of Ionic is publicly documented.
 - [Bestinvest](https://ionic.io/resources/case-studies/bestinvest) - Investment platform wrapped for iOS and Android.
 - [Burger King](https://ionic.io/resources/articles/burger-king-design-system) - How Burger King brought their design system to mobile.
 - [DayClocks Agenda](https://ionic.io/resources/case-studies/dayclocks) - Family agenda app that moved from Cordova.
+- [ERPlora](https://erplora.com) - Cloud ERP and point of sale for small businesses in Spain, built with Ionic Vue.
 - [Komed Health](https://ionic.io/resources/case-studies/komed) - Clinical communication app for hospitals.
 - [MyBlock](https://ionic.io/resources/case-studies/hrblock) - Tax preparation app by H&R Block.
 - [Spreekuur.nl](https://ionic.io/resources/case-studies/topicus) - A Dutch healthcare consultation app by Topicus.
